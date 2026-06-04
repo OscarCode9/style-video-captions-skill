@@ -86,7 +86,11 @@ def styled_text(text: str) -> str:
     for index, word in enumerate(words):
         safe = escape_ass(word.upper())
         if index == keyword:
-            rendered.append(r"{\c&H00FF802F&}" + safe + r"{\c&H00FFFFFF&}")
+            rendered.append(
+                r"{\fnBarlow Condensed\c&H00FF802F&\i1\fscx116\fscy116}"
+                + safe
+                + r"{\fnArchivo Black\c&H00FFFFFF&\i0\fscx100\fscy100}"
+            )
         else:
             rendered.append(safe)
     return " ".join(rendered)

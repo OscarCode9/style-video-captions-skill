@@ -6,7 +6,7 @@ Codex skill for transcribing videos with faster-whisper tiny and burning polishe
 
 - Archivo Black typography
 - White primary captions
-- Electric-blue keyword emphasis
+- Electric-blue keyword emphasis in lightweight Barlow Condensed Italic
 - Translucent ink-blue background
 - Short pop/fade motion
 - Safe positioning for vertical social video

@@ -13,6 +13,7 @@ Use the bundled **Archivo** variable font with this editorial-tech system:
 
 - White primary text: `#FFFFFF`
 - Electric-blue keyword: `#2F80FF`
+- Blue keyword set in lightweight Barlow Condensed Italic and approximately 16% larger
 - Ink-blue translucent box/outline: `#071A33`
 - Maximum two lines and short phrases
 - Bottom-center placement above mobile UI safe zones

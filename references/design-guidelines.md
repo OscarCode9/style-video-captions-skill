@@ -12,6 +12,7 @@
 - Canvas: 1080x1920 reference resolution
 - Font: Archivo, weight 800-900
 - Font size: 70 px
+- Keyword emphasis: Barlow Condensed Italic regular weight, electric blue, 116% scale
 - Bottom margin: 330 px
 - Side margins: 90 px
 - Outline: 4 px ink blue
