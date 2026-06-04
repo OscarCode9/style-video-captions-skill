@@ -1,0 +1,34 @@
+# Private and generated media
+*.mp4
+*.mov
+*.m4v
+*.avi
+*.mkv
+*.wav
+*.mp3
+*.aac
+*.srt
+*.vtt
+*.ass
+*.jpg
+*.jpeg
+*.png
+
+# Secrets and local configuration
+.env
+.env.*
+*.key
+*.pem
+*.p12
+.ssh/
+
+# Caches and build output
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.log
+Thumbs.db
+.DS_Store
